@@ -1,0 +1,6 @@
+train: "Hanbin42/korean_dataset"
+valid: "Hanbin42/korean_dataset"
+tokenizer_name_or_path: "skt/kogpt2-base-v2"
+wrap: true
+cache_dir: "/home/elicer/lhb01/cache/01"
+streaming: false
